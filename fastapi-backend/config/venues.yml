@@ -1,0 +1,33 @@
+tasks:
+  - key: usenix_security
+    class: fetchers.usenix_security.UsenixSecurityFetcher
+    start_year: 2020
+    schedule:
+      trigger: cron
+      day: 1
+      hour: 3
+      minute: 0
+  - key: ieee_s&p
+    class: fetchers.ieee_sp.IeeeSPFetcher
+    start_year: 2020
+    schedule:
+      trigger: cron
+      day: 1
+      hour: 3
+      minute: 0
+  - key: ndss
+    class: fetchers.ndss.NDSSFetcher
+    start_year: 2020
+    schedule:
+      trigger: cron
+      day: 1
+      hour: 3
+      minute: 0
+  - key: ccs
+    class: fetchers.acm_ccs.ACMCCSFetcher
+    start_year: 2020
+    schedule:
+      trigger: cron
+      day: 1
+      hour: 3
+      minute: 0
